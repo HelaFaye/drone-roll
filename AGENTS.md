@@ -72,5 +72,6 @@ This project controls a Parrot Rolling Spider drone through Python/Kivy and the 
 - Preserve protocol provenance and distinguish documented ARSDK behavior from reverse-engineered or inferred fields.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `b3b/drone-roll`.
 
 Based on Parrot ARSDK/drone control protocols. Check authoritative protocol/SDK docs and Python/Kivy dependency changes before altering packets or flight behavior.
