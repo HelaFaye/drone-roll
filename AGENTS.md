@@ -26,3 +26,10 @@ This project controls a Parrot Rolling Spider drone through Python/Kivy and the 
 - Treat motor/flight commands as safety-critical. Unit-test packet encoding, command sequencing, and connection loss with mocks; do not run live-flight tests in CI or on a populated workbench.
 - Any physical flight validation must be deliberate, in a clear permitted area, with propeller and battery hazards addressed. Report simulator/mock coverage separately from flight validation.
 - Preserve protocol provenance and distinguish documented ARSDK behavior from reverse-engineered or inferred fields.
+
+## Regular upstream review
+
+- This repository contains forked or adapted upstream code. At the start of work that touches inherited code, check the parent project's current development branch, recent commits, tags/releases, changelog, and contribution guidance.
+- Review upstream currency at least monthly while the fork is active, and again before releases or major integrations. Record the date and exact upstream ref reviewed, relevant changes, and whether each was adopted, deferred, or rejected with a reason.
+- Compare before syncing. Prefer focused backports or cherry-picks; do not blindly merge upstream or discard local adaptations. Verify API/build compatibility and run the affected tests after each adopted change.
+- Send generally useful fixes to the owning upstream project when appropriate, preserving licensing and attribution. Link relevant upstream issues, pull requests, and source commits in the handoff.
